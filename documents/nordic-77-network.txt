@@ -1,0 +1,26 @@
+PROJECT NORDIC-77
+Network Infrastructure Documentation
+
+Location: Northern Sweden
+Environment: Internal Network Lab
+
+Core Switch:
+Hostname: NORDIC-CORE-01
+Management IP: 10.77.99.254
+Management VLAN: 99
+
+VLAN Configuration:
+VLAN 10 - Employees
+VLAN 20 - Servers
+VLAN 30 - Guest Network
+VLAN 40 - Industrial OT
+VLAN 99 - Network Administration
+
+Routing Protocol: OSPF
+OSPF Area: 0
+
+Firewall: NORDIC-FW-01
+DNS Server: 10.77.20.10
+DHCP Server: 10.77.20.11
+
+Project Status: Operational
